@@ -1,1 +1,1 @@
-Welcome to the ATP wiki!
+Welcome to the EasyModd wiki!
